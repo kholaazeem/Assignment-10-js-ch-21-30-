@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+    <script>
+        // Q NO 01 
+       document.write("<h1>Q NO 01: </h1>");
+
+        let userInp = +prompt('Enter any positive integer');
+        document.write("Number:" + " " + userInp + "<br>");
+        document.write( "Round off value:" + " " + Math.round(userInp  ) +"<br>");
+        document.write("Floor value:" +  " " + Math.floor(userInp ) + "<br>");
+        document.write("Ceil value:" + " " + Math.ceil(userInp ) + "<br>");
+
+
+        // Q NO 02
+        document.write("<h1>Q NO 02: </h1>");
+
+        let deciNum = +prompt("Enter any negative floating point");
+        document.write("Decimal Number:" + " " + deciNum + "<br>");
+        document.write("Round off value:" + " " + Math.round(deciNum) + "<br>");
+        document.write("Floor value: " + " " + Math.floor(deciNum) + "<br>");
+        document.write("Ceil value:" + " " + Math.ceil(deciNum) );
+
+
+        // Q NO 03
+       document.write("<h1>Q NO 03: </h1>");
+
+       let userInput = +prompt("Find absolute value of:");
+       let absVal = Math.abs(userInput);
+       document.write("The absolute value of " + " " + userInput + " " + "is" + " " + absVal);
+
+
+       // Q NO 04
+       document.write("<h1>Q NO 04: </h1>");
+
+       let randNum = Math.floor(Math.random() *6) + 1;
+       document.write("Random dice:" + " " + randNum);
+
+
+       // Q NO 05
+        document.write("<h1>Q NO 05: </h1>");
+
+        let coin = Math.floor(Math.random()*3);
+        if(coin== 2){
+            document.write(coin + "<br>" + "Random coin value:" + " " + "Head");
+        }else if (coin == 1) {
+            document.write(coin + "<br>" + "Random coin value:" + " " + "Tail");
+        }else{
+            document.write("Try Again")
+        }
+
+
+         // Q NO 06
+        document.write("<h1>Q NO 06: </h1>");
+
+        let randomNumb = Math.floor(Math.random() *100) + 1;
+        document.write("Random Number between 1 to 100:" + " " + randomNumb);
+
+
+          // Q NO 07
+        document.write("<h1>Q NO 07: </h1>");
+
+        let uInp = prompt("Enter your weight in kilogram");
+        let weight = parseFloat(uInp);
+        document.write("The weight of the user is " + " " + weight + " " + "Kilograms.")
+        
+
+          // Q NO 08
+        document.write("<h1>Q NO 08: </h1>");
+
+        let secretNum = Math.floor(Math.random()*10)+ 1;
+        let uInput = +prompt("Enter any number from 1 to 10");
+        if(secretNum == uInput){
+            document.write("Congratulations You won");
+
+        }else{
+            document.write("Oops Try Again ");
+        }
+    </script>
+
+</body>
+</html>

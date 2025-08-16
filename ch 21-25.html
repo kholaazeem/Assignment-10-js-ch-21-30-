@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // Q NO 01
+ document.write("<h1>Q NO 01: </h1>");
+
+        // First name from user
+        let fName = prompt("Enter your first name");
+        // Last name from user 
+        let lName = prompt("Enter your last name");
+        //merge both name 
+        let flName = fName + " " + lName
+        console.log(flName);
+        // greeting of user with his/her full name
+        alert("Hello" + " " + flName + "!" + "<br>")
+        
+
+          // Q NO 02
+ document.write("<h1>Q NO 02: </h1>");
+
+           // take input from user 
+        const phone = prompt("What is your favourite model of mobile phone?");
+        // length  of string
+        const length = phone.length; // here it also cout spaces as a string
+        document.write ("My favourite phone is" + " " + phone + " " + " <br>" + "Length of string:" + " " + length + "<br>");
+
+
+        // Q NO 03
+ document.write("<h1>Q NO 03: </h1>");
+
+          var word = "Pakistani"
+        var firstIndex = word.indexOf("n")
+        document.write("String" + " " + word + "<br>" + "index of 'n':" + firstIndex + "<br>")
+
+
+        // Q NO 04
+ document.write("<h1>Q NO 04: </h1>");
+
+         let wordd = "Hello World"
+        let lastIndex = wordd.lastIndexOf("l")
+        document.write("String:" + " " + wordd + "<br>" + "Last index of 'l':" + " " +lastIndex + "<br>")
+
+
+        // Q NO 05
+ document.write("<h1>Q NO 05: </h1>");
+
+         let wrd = "Pakistani"
+        let character = wrd.charAt(3)
+        document.write("String:" + " " + wrd + "<br>" + "Character at index 3:" + " " + character + "<br>")
+
+        // Q NO 06
+ document.write("<h1>Q NO 06: </h1>");
+
+         // first name from user
+        let firstName = prompt("Enter your first name")
+        // last name from user
+        let lastName = prompt("Enter your last name")
+        // merge both names
+        let fullName = firstName .concat( " " ,lastName)
+        // greeting of user with his/her full name
+        alert("Hello" + " " + fullName + "!" + "<br>")
+
+
+        // Q NO 07
+ document.write("<h1>Q NO 07: </h1>");
+
+        let city = "Hyderabad"
+        let newCity = city.replace("Hyder" , "Islam")
+        document.write("City:" + " " + city + "<br>" + "After replacement:" + " " + newCity + "<br>" )
+
+
+        // Q NO 08
+ document.write("<h1>Q NO 08: </h1>");
+
+               let msg = "Ali and Sami are best friends.They play cricket and football together.";
+        let updMsg = msg.replace(/and/g, "&")
+        document.write("Orignal Message:" + " " + msg + "<br> " + "Updated Message:" + " " + updMsg + " <br>")
+
+
+        // Q NO 09
+ document.write("<h1>Q NO 09: </h1>");
+
+          const str = "472"
+        const num = Number(str)
+        document.write("Value:" + " " + str + "<br>" +"Type:" + " " + typeof str  + " <br>" + "Value:" + " " + num + "<br>" +"Type:" + " " + typeof num + "<br>")
+    
+
+        // Q NO 10
+ document.write("<h1>Q NO 10: </h1>");
+
+         const usrInput = prompt("Enter any text")
+        const upperCase = usrInput.toUpperCase()
+        document.write("User Input:" + " " + usrInput + "<br>" + "Upper case:" + " " + upperCase + "<br>")
+
+
+        // Q NO 11
+ document.write("<h1>Q NO 11: </h1>");
+
+           let userInput = prompt("Enter any text...")
+        let titleCase = userInput.charAt(0).toUpperCase() + userInput.slice(1).toLowerCase()
+        document.write("User Input:" + " " + userInput + "<br> " + "Title Case:" + " " + titleCase  + "<br>")
+
+
+        // Q NO 12
+ document.write("<h1>Q NO 12: </h1>");
+
+        var number = 35.36
+        var res = number.toString().replace("." , "")
+        console.log(typeof res)
+        console.log(typeof number);
+        
+        document.write("Number:" + " " + number+ " <br>" + "Result:" + " " + res  + "<br>")
+
+
+        // Q NO 13
+ document.write("<h1>Q NO 13: </h1>");
+
+         let uuserName = prompt("Enter your name")
+        if (
+        uuserName.includes("@") ||
+        uuserName.includes(".") ||
+        uuserName.includes(",") ||
+        uuserName.includes('!')
+
+        ){
+      alert("Please enter a valid username")
+        }else{
+            alert(uuserName + "<br>")
+        }
+        
+
+
+
+        // Q NO 14
+ document.write("<h1>Q NO 14: </h1>");
+
+         let items=["cake", "apple pie","cookies","chips","patties"]
+        let uInput = prompt("Welcome to ABC Bakery . What do you want to order  sir/mam?")
+        let searchItem = uInput.toLowerCase()
+        let index = items.indexOf(searchItem)
+        if(uInput!==items){
+            alert(uInput + " " + "is availaable at index" + " " + index + " " + "in our bakery.")
+        }else{
+            alert("We are sorry" + " " + uInput + " " + "is not available in our bakery." + "<br>")
+        }
+
+
+
+        // Q NO 15
+ document.write("<h1>Q NO 15: </h1>");
+
+         let password = prompt("Enter your password")
+        // cheek conditions
+        let startWithLetter = isNaN(password[0])  //fist letter is not a number
+        let alphabets = /[a-z A-z]/.test(password) //atleast one alphabets
+        let numbers = /[0-9]/.test(password)  // atleast one number
+        let lnth = password.lnth >= 6  // must be 6 character password
+
+        if(startWithLetter  && alphabets  && numbers  && lnth){
+            alert(password)
+        }else{
+            alert("Entered password is" + " " + password + "<br>" + "Password can not begin with a number" + "<br> " + "Please wnter a valid password" + "<br>")
+        }
+
+
+
+        // Q NO 16
+ document.write("<h1>Q NO 16: </h1>");
+
+          let uni = "University of Karachi"
+        let uniArr = uni.split("") 
+
+        for(let i = 0 ; i < uniArr.length ; i++){
+            document.write(uniArr[i] + "<br>")
+        }
+
+
+
+        // Q NO 17
+ document.write("<h1>Q NO 17: </h1>");
+
+         let userrInput = prompt("Enter any text")
+        let lastChar = userrInput.charAt(userrInput.length - 1)
+
+        document.write("User input:" + " " + userrInput + "<br>" + "Last character of input:" + " " + lastChar + "<br>")
+        // Q No 18
+ document.write("<h1>Q NO 18: </h1>");
+
+        let text = "The quick brown fox jumps over the lazy dog."
+        let ltext = text.toLowerCase()
+        let w = "the"
+        let count = 0
+        let wordArr = ltext.split('');
+
+        for (let i = 0; i < wordArr.length; i++) {
+          if (wordArr === w){
+            count++
+          }
+          
+        }
+
+        document.write("Text: " + text + "<br>");
+        document.write("There are " + count + " occurrence(s) of word " + w + "<br>");
+
+
+        
+    </script>
+</body>
+</html>
